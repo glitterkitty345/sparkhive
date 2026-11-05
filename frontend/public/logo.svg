@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Sparkhive">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f8a37"/>
+      <stop offset="0.55" stop-color="#72b52f"/>
+      <stop offset="1" stop-color="#c3e35b"/>
+    </linearGradient>
+  </defs>
+  <polygon points="50,6 88,28 88,72 50,94 12,72 12,28" fill="url(#g)" stroke="url(#g)" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M50 25 C52 42 58 48 75 50 C58 52 52 58 50 75 C48 58 42 52 25 50 C42 48 48 42 50 25 Z" fill="#fff"/>
+  <path d="M70 22 C70.8 28 72 29.2 78 30 C72 30.8 70.8 32 70 38 C69.2 32 68 30.8 62 30 C68 29.2 69.2 28 70 22 Z" fill="#fff" opacity="0.85"/>
+</svg>

@@ -1,0 +1,233 @@
+@import "tailwindcss";
+
+@theme {
+
+  --color-primary: #0B120E;
+  --color-primary-hover: #132018;
+  --color-primary-light: #1C2E24;
+  --color-primary-dark: #000000;
+  --color-primary-foreground: #F2FFF0;
+
+  --color-accent: #7FD858;
+  --color-accent-hover: #74D24A;
+  --color-accent-foreground: #0B120E;
+
+  --color-background: #F0FFE8;       
+  --color-foreground: #0B120E;
+
+  --color-card: #DDF7CF;               
+  --color-muted: #C9F0B8;             
+  --color-muted-foreground: #1F4D32;   
+
+  --color-secondary: #5FB43E; 
+  --color-secondary-foreground: #F2FFF0;
+
+  --color-success: #7FD858;
+  --color-success-foreground: #0B120E;
+
+  --color-destructive: #B91C1C;
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-border: #9EDC87;              
+  --color-input: #C9F0B8;             
+  --color-ring: #7FD858;              
+  --color-overlay: #000000;
+}
+
+
+
+
+@layer base {
+  :root {
+  }
+  
+  * {
+    border-color: rgb(var(--color-border));
+  }
+  
+  body {
+    background-color: rgb(var(--color-background));
+    color: rgb(var(--color-foreground));
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  @keyframes gradient {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+
+  @keyframes flow {
+    0% {
+      transform: translate(0%, 0%) rotate(0deg) scale(1);
+    }
+    25% {
+      transform: translate(5%, 10%) rotate(2deg) scale(1.05);
+    }
+    50% {
+      transform: translate(-5%, 5%) rotate(-2deg) scale(0.95);
+    }
+    75% {
+      transform: translate(-10%, -5%) rotate(1deg) scale(1.02);
+    }
+    100% {
+      transform: translate(0%, 0%) rotate(0deg) scale(1);
+    }
+  }
+
+  @keyframes flow-reverse {
+    0% {
+      transform: translate(0%, 0%) rotate(0deg) scale(1);
+    }
+    25% {
+      transform: translate(-8%, -5%) rotate(-3deg) scale(1.03);
+    }
+    50% {
+      transform: translate(8%, -8%) rotate(2deg) scale(0.97);
+    }
+    75% {
+      transform: translate(5%, 8%) rotate(-1deg) scale(1.04);
+    }
+    100% {
+      transform: translate(0%, 0%) rotate(0deg) scale(1);
+    }
+  }
+
+  @keyframes flow-alt {
+    0% {
+      transform: translate(0%, 0%) rotate(0deg) skewX(0deg);
+    }
+    33% {
+      transform: translate(-6%, 8%) rotate(3deg) skewX(2deg);
+    }
+    66% {
+      transform: translate(6%, -6%) rotate(-2deg) skewX(-2deg);
+    }
+    100% {
+      transform: translate(0%, 0%) rotate(0deg) skewX(0deg);
+    }
+  }
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-gradient {
+    animation: gradient 3s ease infinite;
+    background-size: 200% 200%;
+  }
+
+  .animate-gradient-slow {
+    animation: gradient 4s ease infinite;
+    background-size: 400% 400%;
+  }
+
+  .animate-gradient-reverse {
+    animation: gradient 6s ease infinite reverse;
+    background-size: 400% 400%;
+  }
+
+  .animate-flow {
+    animation: flow 12s ease-in-out infinite;
+  }
+
+  .animate-flow-reverse {
+    animation: flow-reverse 15s ease-in-out infinite;
+  }
+
+  .animate-flow-alt {
+    animation: flow-alt 18s ease-in-out infinite;
+  }
+
+  .animate-marquee {
+    animation: marquee 20s linear infinite;
+  }
+
+  .bg-300\% {
+    background-size: 300% 300%;
+  }
+
+  @keyframes aurora-1 {
+    0%, 100% {
+      transform: translate3d(0, 0, 0);
+    }
+    50% {
+      transform: translate3d(5%, 5%, 0);
+    }
+  }
+
+  @keyframes aurora-2 {
+    0%, 100% {
+      transform: translate3d(0, 0, 0);
+    }
+    50% {
+      transform: translate3d(-5%, 3%, 0);
+    }
+  }
+
+  @keyframes aurora-3 {
+    0%, 100% {
+      transform: translate3d(0, 0, 0);
+    }
+    50% {
+      transform: translate3d(3%, -5%, 0);
+    }
+  }
+
+  .animate-aurora-1 {
+    animation: aurora-1 25s linear infinite;
+  }
+
+  .animate-aurora-2 {
+    animation: aurora-2 30s linear infinite;
+  }
+
+  .animate-aurora-3 {
+    animation: aurora-3 35s linear infinite;
+  }
+
+  @keyframes shrink {
+    0% {
+      width: 100%;
+    }
+    100% {
+      width: 0%;
+    }
+  }
+
+  .gradient-text {
+    background: linear-gradient(90deg, #3fa23f 0%, #72b52f 50%, #c3e35b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .gradient-hover:hover, .hover\:gradient-text:hover {
+    background: linear-gradient(90deg, #3fa23f 0%, #72b52f 50%, #c3e35b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .gradient-bg {
+    background: linear-gradient(90deg, #3fa23f 0%, #72b52f 50%, #c3e35b 100%);
+  }
+}
